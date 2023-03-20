@@ -20,7 +20,7 @@ Ik heb een breakdown gemaakt met html elementen die ik denk nodig te hebben. Ik 
 # Intregeren
 
 20-3 
-Ik heb de code die ik van de vorige sprint heb in deze reposetory gezet. 
+Ik heb de code die ik van de vorige sprint heb in deze reposetory gezet. Ik heb insomnia gedownload om te helpen met de api.
 
 # Testen
 
