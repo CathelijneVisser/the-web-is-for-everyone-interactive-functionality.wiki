@@ -15,7 +15,10 @@ Mijn wireflow begint op het home scherm, dat is ook de overzichts pagina. Je kom
 Ik heb een breakdown gemaakt met html elementen die ik denk nodig te hebben. Ik heb een header en een nav. Ik heb twee sections een met het overzicht en een met het formulier. In het formulier heb ik fieldset imputs en labels nodig.
 
 # Bouwen
+22-3 
+Ik heb een route gemaakt voor mijn formulier en ik heb een post geschreven. Ik heb en begin gemaakt aan het formulier. Bij de get route voor het formulier was er een error die uiteindelijkj opgelost is door de hele laptop opnieuw optestarten zonder enig idee waarom dat de error verholpen heeft. Het probleem was eerst dat ik in de nav verkeerd naar de booking site verwees maar toen dat opgelost was bleef de site laden terwijl de search site wel bereikbaar was. Na het opnieuw opstarten werkte het wel weer fatsoenlijk.
 
+<code voorbeeld post en get>
 
 # Intregeren
 
