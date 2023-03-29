@@ -39,6 +39,8 @@ white-space: nowrap;
 }
 ```  
 
+Ik heb aan de styling van mijn site gewerkt en aan de javascript. Ik heb mijn formulier wat beter styling gegeven en de overzichtspagina heb ik gestyled. Ik heb in javascript gewerkt aan de datum meegeven als je op book now drukt en dat je niet in het verleden kunt boeken.
+
 # Intregeren
 
 20-3  
