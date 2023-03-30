@@ -41,6 +41,9 @@ white-space: nowrap;
 
 Ik heb aan de styling van mijn site gewerkt en aan de javascript. Ik heb mijn formulier wat beter styling gegeven en de overzichtspagina heb ik gestyled. Ik heb in javascript gewerkt aan de datum meegeven als je op book now drukt en dat je niet in het verleden kunt boeken.
 
+30-3
+Ik heb ervoor gezorgd dat wanneer je op de book now link klikt de datum automatisch ingevult word op vandaag. En ik heb ervoor gezorgd dat als je op book later of op book now klikt de smartzone correct ingevult word.
+
 # Intregeren
 
 20-3  
