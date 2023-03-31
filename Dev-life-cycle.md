@@ -53,6 +53,16 @@ Ik heb de code die ik van de vorige sprint heb in deze reposetory gezet. Ik heb 
 
 # Testen 
 
- 
+ 31-3
+Ik heb mijn site op een ipod touch met safari versie 6 getest. 
 
- 
+De css styling werkt niet, maar in principe is de site nog steeds te gebruiken.
+De javascript werkt ook niet, dus als je een datum invult word niet automatisch de andere datum ook ingevuld. Ook werkt de failsafe om te voorkomen dat je een datum in het verleden selecteerd niet. 
+Als je een reservatie maakt en je het formulier verstuurd crashed de site (het bleek niet de site te zijn maar aan de api/code te liggen). 
+
+
+Ik heb ook mijn site op verschillende browsers getest.
+
+In edge heb ik geen problemen gevonden. Je kan nog steeds goed door de site tabben, je kan niet in het verleden reserveren. Als ik op book now klik dan vult hij alle info in. 
+
+In firefox gaat het met de focus nog mis. De focus verdwijnt op de book now linkjes. Ook kom je de select niet in met tab en enter. 
