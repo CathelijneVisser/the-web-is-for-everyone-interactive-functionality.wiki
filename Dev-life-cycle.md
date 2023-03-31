@@ -65,4 +65,8 @@ Ik heb ook mijn site op verschillende browsers getest.
 
 In edge heb ik geen problemen gevonden. Je kan nog steeds goed door de site tabben, je kan niet in het verleden reserveren. Als ik op book now klik dan vult hij alle info in. 
 
-In firefox gaat het met de focus nog mis. De focus verdwijnt op de book now linkjes. Ook kom je de select niet in met tab en enter. 
+In firefox gaat het met de focus nog mis. De focus verdwijnt op de book now linkjes. Ook kom je de select niet in met tab en enter.
+
+Ik heb hem in chrome gebouwd dus daar werkt alles.
+
+Ik safari stond er naast mijn smartzone lijst een witte balk waarvan ik geen idee heb waarom hij er inzit. Voor de rest is alles wel functioneel. 
