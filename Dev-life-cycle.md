@@ -27,8 +27,6 @@ Ik heb een breakdown gemaakt met html elementen die ik denk nodig te hebben. Ik 
 
 Ik heb een route gemaakt voor mijn formulier en ik heb een post geschreven. Ik heb en begin gemaakt aan het formulier. Bij de get route voor het formulier was er een error die uiteindelijkj opgelost is door de hele laptop opnieuw optestarten zonder enig idee waarom dat de error verholpen heeft. Het probleem was eerst dat ik in de nav verkeerd naar de booking site verwees maar toen dat opgelost was bleef de site laden terwijl de search site wel bereikbaar was. Na het opnieuw opstarten werkte het wel weer fatsoenlijk.   
 
-<code voorbeeld post en get> 
-
 29-3
 
 Ik heb bij het stylen van een link een nieuwe css property gevonden, ik wou dat mijn link niet naar een andere regel versprong.
@@ -44,11 +42,42 @@ Ik heb aan de styling van mijn site gewerkt en aan de javascript. Ik heb mijn fo
 30-3
 Ik heb ervoor gezorgd dat wanneer je op de book now link klikt de datum automatisch ingevult word op vandaag. En ik heb ervoor gezorgd dat als je op book later of op book now klikt de smartzone correct ingevult word.
 
+Dit is hoe de post er uiteindelijk uit is komen te zien.
+Eerst wordt de tijd aangepast zodat het in het format staat waarin de API het wilt hebben. Dan geef ik een url mee waarvan een deel uit een .env bestand komt. Die worden in een post Json meegestuurd. En dan voor ik een get uit zodat de data om de website opnieuw te laden er is. 
+
+``` js
+app.post('/', (request, response) => {
+    request.body.timeStart = request.body.dateStart + 'T' + request.body.timeStart + ':00Z';
+    request.body.timeEnd = request.body.dateEnd + 'T' + request.body.timeEnd + ':00Z';    
+    let url = `${process.env.API_URL}/reservations`
+    postJson(url, request.body).then((data) => {
+      let newReservation = { ... request.body}
+     if (data.success) {
+          response.redirect('/?reservationPosted')
+      }
+      else {
+      const errorMessage = data.message
+      const newData = { error: errorMessage, values: newReservation }
+
+        let urlSmartzones = `${process.env.API_URL}/smartzones`
+        fetchJson(urlSmartzones).then((smartzones) => {
+          let id = request.query.id || 'clene4gw60aqg0bunwwpawr1p'
+          let url = `${process.env.API_URL}/reservations?id=${id}`
+          fetchJson(url).then((reservations) => {
+            let data = {smartzones: smartzones, reservations: reservations}
+            response.render('book', {smartzones: data.smartzones.smartzones, selectedSmartzoneId: id, time: time})
+          })
+        })
+      }
+    })
+  })
+```
+
 # Intregeren
 
 20-3  
 
-Ik heb de code die ik van de vorige sprint heb in deze reposetory gezet. Ik heb insomnia gedownload om te helpen met de api. 
+Ik heb de code die ik van de vorige sprint heb in deze reposetory gezet. Ik heb insomnia gedownload om te helpen met het kijken wat er met de API gebeurt. 
   
 
 # Testen 
