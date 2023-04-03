@@ -20,7 +20,19 @@ Mijn wireflow begint op het home scherm, dat is ook de overzichts pagina. Je kom
 
 Ik heb een breakdown gemaakt met html elementen die ik denk nodig te hebben. Ik heb een header en een nav. Ik heb twee sections een met het overzicht en een met het formulier. In het formulier heb ik fieldset imputs en labels nodig. 
 
+
+3-4 
+Ik heb een site map en een control flow gemaakt van mijn site. 
+
+<img site map>
+
+In deze site map staan de twee pagina's die ik heb gemaakt, ze bestaan beide uit partials. De eerst pagina is de pagina met de kaart als je daar naar de book site gaat kom je op de tweede pagina. De book pagina is in prince een pagina maar op basis van de url parameters die meegegeven worden, word er al wat informatie in het formulier ingevult, dus ik heb het als meerder pagina's getekent.
   
+
+<img control flow> 
+
+In deze control flow staat hoe de routes can de index en de book pagina gaan, ook staat er hoe de post route gaat. 
+
 # Bouwen 
 
 22-3  
