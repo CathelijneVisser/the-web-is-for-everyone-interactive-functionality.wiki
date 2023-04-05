@@ -11,25 +11,33 @@ Ik heb de leertaak doorgelezen, en gekeken naar wat ik voor elk deel van de dev 
 
 Ik heb een wireflow en een breakdown gemaakt.  
 
-<img src="" alt="">  
+<img src="https://user-images.githubusercontent.com/112855711/230053752-4216b318-9466-4ce1-a937-a8b8f2971808.png" alt="">  
 
 Mijn wireflow begint op het home scherm, dat is ook de overzichts pagina. Je komt op de detail pagina door op de knop met het i'tje te klikken. Je ko t op de booking pagina door of onder in het menu op book te drukken of door op book later te klikken bij de smartzone. Alle pagina's hebben een data base error state. Er zijn twee errors voor als je een smartzone wilt reseveren. Of er mist informatie/informatie is niet goed ingevuld, en de plek kan niet beschikbaar zijn. Als het gelukt is om een smartzone te reserveren ga je terug naar de overzichtspagina en krijg je een melding die je verteld dat de reservering gelukt is. 
 
 
-<img src="" alt="">  
+<img src="https://user-images.githubusercontent.com/112855711/230053744-e2069659-d0c1-4008-8029-63adb9952cd6.png" alt="">  
 
 Ik heb een breakdown gemaakt met html elementen die ik denk nodig te hebben. Ik heb een header en een nav. Ik heb twee sections een met het overzicht en een met het formulier. In het formulier heb ik fieldset imputs en labels nodig. 
 
+27-3
+Ik heb een schets gemaakt waarin ik laat zien hoe ik mijn progressive enhancment laat zien
+
+<img src="https://user-images.githubusercontent.com/112855711/230053748-c2e16a7f-6a63-426f-9e86-9f2ff69ac265.png" alt="">
+
+Je ziet links de site met pure html. je kan de site nog steeds gebruiken en je kan nog steeds een smartzone reserveren maar het zien er niet mooi uit.
+Dan in het midden zie je de site met styling de site ziet er nu wel mooi uit en je kan nog steeds reserveren.
+Rexhts zie je de site met javascript er zijn wat kleine niet zo makkelijk zichtbare aanpassingen waardoor het gebruiken van de site om een smartzone te reserveren makkelijker is. Zoals dat de datum automatisch ingevuld word.
 
 3-4 
 Ik heb een site map en een control flow gemaakt van mijn site. 
 
-<img site map>
+<img src="https://user-images.githubusercontent.com/112855711/230053743-9964c2b4-b80b-4095-8078-87a07551930b.png" alt="">
 
 In deze site map staan de twee pagina's die ik heb gemaakt, ze bestaan beide uit partials. De eerst pagina is de pagina met de kaart als je daar naar de book site gaat kom je op de tweede pagina. De book pagina is in prince een pagina maar op basis van de url parameters die meegegeven worden, word er al wat informatie in het formulier ingevult, dus ik heb het als meerder pagina's getekent.
   
 
-<img control flow> 
+<img src="https://user-images.githubusercontent.com/112855711/230053739-489924b6-e3ce-4031-8338-a87dee863d2b.png" alt=""> 
 
 In deze control flow staat hoe de routes can de index en de book pagina gaan, ook staat er hoe de post route gaat. 
 
@@ -112,3 +120,15 @@ In firefox gaat het met de focus nog mis. De focus verdwijnt op de book now link
 Ik heb hem in chrome gebouwd dus daar werkt alles.
 
 Ik safari stond er naast mijn smartzone lijst een witte balk waarvan ik geen idee heb waarom hij er inzit. Voor de rest is alles wel functioneel. 
+
+
+![adfa](https://user-images.githubusercontent.com/112855711/230053726-72a3ea15-7cbd-4fe7-9f6f-b30f233c6653.jpg)
+![dagf pnp](https://user-images.githubusercontent.com/112855711/230053738-e66ec28a-3f77-4fc9-b15b-eab92aecb8ac.jpg)
+
+
+
+
+
+![thumbnail_IMG_2010](https://user-images.githubusercontent.com/112855711/230053753-b0846658-5b9f-4e40-be15-a369081fba2d.jpg)
+![thumbnail_IMG_2012](https://user-images.githubusercontent.com/112855711/230053756-13e08ea6-a1c5-4a42-b222-3ffeb78b2dcc.jpg)
+![zfgf](https://user-images.githubusercontent.com/112855711/230053761-b9d2b117-1d7b-4c27-ad85-fd3b5339b369.jpg)
