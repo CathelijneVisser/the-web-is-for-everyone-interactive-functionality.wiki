@@ -58,24 +58,25 @@ Dit is hoe de post er uiteindelijk uit is komen te zien.
 Eerst wordt de tijd aangepast zodat het in het format staat waarin de API het wilt hebben. Dan geef ik een url mee waarvan een deel uit een .env bestand komt. Die worden in een post Json meegestuurd. En dan voor ik een get uit zodat de data om de website opnieuw te laden er is. 
 
 ``` js
-app.post('/', (request, response) => {
-    request.body.timeStart = request.body.dateStart + 'T' + request.body.timeStart + ':00Z';
+  app.post('/post', (request, response) => { 
+    request.body.timeStart = request.body.dateStart + 'T' + request.body.timeStart + ':00Z'; 
     request.body.timeEnd = request.body.dateEnd + 'T' + request.body.timeEnd + ':00Z';    
     let url = `${process.env.API_URL}/reservations`
     postJson(url, request.body).then((data) => {
-      let newReservation = { ... request.body}
-     if (data.success) {
-          response.redirect('/?reservationPosted')
+      let newReservation = { ... request.body} 
+     if (data.data.id.length > 0) {
+          response.redirect('/?reservationPosted') 
       }
       else {
-      const errorMessage = data.message
+      const errorMessage = data.message //als er een foutmelding is word die in een variable gezet
       const newData = { error: errorMessage, values: newReservation }
 
-        let urlSmartzones = `${process.env.API_URL}/smartzones`
-        fetchJson(urlSmartzones).then((smartzones) => {
+        let urlSmartzones = `${process.env.API_URL}/smartzones` 
+        fetchJson(urlSmartzones).then((smartzones) => { 
           let id = request.query.id || 'clene4gw60aqg0bunwwpawr1p'
+          let time = request.query.time 
           let url = `${process.env.API_URL}/reservations?id=${id}`
-          fetchJson(url).then((reservations) => {
+          fetchJson(url).then((reservations) => { 
             let data = {smartzones: smartzones, reservations: reservations}
             response.render('book', {smartzones: data.smartzones.smartzones, selectedSmartzoneId: id, time: time})
           })
