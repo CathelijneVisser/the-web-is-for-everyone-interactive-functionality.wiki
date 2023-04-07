@@ -102,6 +102,9 @@ Ik heb de code die ik van de vorige sprint heb in deze reposetory gezet. Ik heb 
   
 
 # Testen 
+24-3
+Bij de code en design review heb ik mijn werk gepresenteerd en issues en feedback ontvangen. Ik heb ook bij andere feedback en issues in geschoten.
+
 
  31-3
 Ik heb mijn site op een ipod touch met safari versie 6 getest. 
@@ -124,11 +127,7 @@ Ik safari stond er naast mijn smartzone lijst een witte balk waarvan ik geen ide
 
 ![adfa](https://user-images.githubusercontent.com/112855711/230053726-72a3ea15-7cbd-4fe7-9f6f-b30f233c6653.jpg)
 ![dagf pnp](https://user-images.githubusercontent.com/112855711/230053738-e66ec28a-3f77-4fc9-b15b-eab92aecb8ac.jpg)
-
-
-
-
-
-![thumbnail_IMG_2010](https://user-images.githubusercontent.com/112855711/230053753-b0846658-5b9f-4e40-be15-a369081fba2d.jpg)
-![thumbnail_IMG_2012](https://user-images.githubusercontent.com/112855711/230053756-13e08ea6-a1c5-4a42-b222-3ffeb78b2dcc.jpg)
 ![zfgf](https://user-images.githubusercontent.com/112855711/230053761-b9d2b117-1d7b-4c27-ad85-fd3b5339b369.jpg)
+
+6-4
+Ik heb mijn werk voor de opdrachtgever gepresenteerd, en feedback gekregen. Mijn feedback was dat ik de volgende keer moet documenteren wat ik gedaan heb en wat ik nog wil gaan doen en dat aan het begin laten zien aan de opdrachtgever. 
